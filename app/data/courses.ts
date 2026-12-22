@@ -33,7 +33,7 @@ export const courses: Semester[] = [
       '[ai 312](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20312%20Natural%20Language%20Processing%20I): natural language processing i [folsom lake college]',
       '[cisd 300](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20300%20Introduction%20to%20Artificial%20Intelligence%20and%20Machine%20Learning): intro to ai & data science [folsom lake college]',
       '[csci 26](https://catalog.sierracollege.edu/course-outlines/csci-0026/): discrete structures [sierra college]',
-      '[csci 66](https://catalog.sierracollege.edu/course-outlines/csci-0066/): oop using c++ [sierra college]',
+      '[csci 66](https://catalog.sierracollege.edu/course-outlines/csci-0066/): object-oriented programming using c++ [sierra college]',
       '[csci 46](https://catalog.sierracollege.edu/course-outlines/csci-0046/): system programming with c [sierra college]',
       '[csci 39](https://catalog.sierracollege.edu/course-outlines/csci-0039/): computer architecture & assembly language [sierra college]',
       '[mech 25](https://catalog.sierracollege.edu/course-outlines/mech-0025/): computing for robotics & automation [sierra college]',
