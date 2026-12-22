@@ -8,29 +8,36 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: 'berkeley meal planner',
-    href: 'https://github.com/swapnilbotu/berkeley-meal-planner',
-    category: 'automation / product',
-    description: 'automatically checks roughly 300 berkeley dining dishes each morning and saves personalized lunch and dinner recommendations to google tasks.',
-    links: [{ label: 'code', href: 'https://github.com/swapnilbotu/berkeley-meal-planner' }],
-  },
-  {
-    title: 'cadswarm',
+    title: 'CADSwarm',
     href: 'https://cadswarm.design',
     category: 'ai / engineering',
-    description: 'collaborative, ai-powered cad tooling built at cal hacks 13.0. contributed structural optimization that reduced material usage by 12.89%.',
+    description: 'CAD platform enabling humans & ai agents to collaboratively design, simulate, and optimize 3D CAD models.',
     links: [{ label: 'code', href: 'https://github.com/swapnilbotu/cadswarm' }, { label: 'site', href: 'https://cadswarm.design' }],
   },
   {
-    title: 'careermatch',
+    title: 'CareerMatch',
     href: 'https://github.com/swapnilbotu/CareerMatch',
     category: 'ai / product',
-    description: 'a career exploration app with a personalized quiz and gemini-powered assistant, used by 1,500+ students in the sacramento area.',
+    description: 'career exploration platform used by 1500+ high school students in sacramento. built a career recommendation system, AI chatbot, and real-world opportunity matching with tailored guidance.',
     links: [{ label: 'code', href: 'https://github.com/swapnilbotu/CareerMatch' }],
   },
   {
-    title: 'microfinance loan reliability',
-    category: 'machine learning / research',
-    description: 'modeled borrower reliability across 2.6m+ loan records using decision trees, random forests, and imbalance-aware training.',
+    title: 'WorldKnower',
+    href: 'https://github.com/TechBroMoho/WorldKnower',
+    category: 'machine learning / computer vision',
+    description: '(geoguessr bot) cnn-based image geolocation system trained on 40k images across 40 top countries.',
+    links: [{ label: 'code', href: 'https://github.com/TechBroMoho/WorldKnower' }],
+  },
+  {
+    title: 'UC Berkeley Meal Planner',
+    href: 'https://github.com/swapnilbotu/berkeley-meal-planner',
+    category: 'automation / product',
+    description: 'automated meal planner analyzing ~300 daily berkeley meal-swipe options against macros and dietary preferences; syncs recommendations to google tasks.',
+    links: [{ label: 'code', href: 'https://github.com/swapnilbotu/berkeley-meal-planner' }],
+  },
+  {
+    title: 'Self-Driving RC Car',
+    category: 'robotics / computer vision',
+    description: 'built autonomous rc car using arduino, lidar, and opencv with canny edge detection and the hough transform, enabling lane keeping, obstacle avoidance, steering, and speed control.',
   },
 ]
