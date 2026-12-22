@@ -32,6 +32,10 @@ function Table({ data }) {
 function CustomLink(props) {
   let href = props.href
 
+  if (href === '/resume.pdf') {
+    return <a {...props} target="_blank" rel="noopener noreferrer" />
+  }
+
   if (href.startsWith('/')) {
     return (
       <Link href={href} {...props}>
