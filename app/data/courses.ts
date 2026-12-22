@@ -5,11 +5,11 @@ export const courses: Semester[] = [
   {
     term: '*spring 2027 (tentative)*',
     courses: [
-      'data 100',
-      'legalst 123',
-      'isf 100j',
-      'data discovery class',
-      'data scholars class',
+      '[data 100](https://ds100.org/): principles & techniques of data science',
+      '[legalst 123](https://undergraduate.catalog.berkeley.edu/courses/1567121): data, prediction & law',
+      '[isf 100j](https://graduate.catalog.berkeley.edu/courses/1479901/overview-aoYks): the social life of computing',
+      '[cdss 170](https://datadisco.cdss.berkeley.edu/schedule/): data discovery research practicum',
+      '[data scholars](https://cdss.berkeley.edu/dsus/student-opportunities/data-scholars): data 100 academic development',
     ],
   },
   {
