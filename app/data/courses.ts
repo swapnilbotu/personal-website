@@ -16,19 +16,19 @@ export const courses: Semester[] = [
     ],
   },
   {
-    term: 'summer 2026 (transfer coursework)',
+    term: 'prior coursework',
     courses: [
-      'data 8 equivalent: foundations of data science (folsom lake college)',
-      'cs 61a equivalent: structure & interpretation of computer programs (diablo valley college)',
-      'linear algebra (west valley college)',
-    ],
-  },
-  {
-    term: 'earlier selected coursework',
-    courses: [
-      'machine learning & natural language processing (folsom lake college)',
-      'data structures and embedded programming (sierra college)',
-      'calculus, statistics, and discrete mathematics',
+      'cisd 351: data science foundations (uc berkeley data 8 equivalent) [folsom lake college]',
+      'cisd 412: computer vision [folsom lake college]',
+      'ai 312: natural language processing i [folsom lake college]',
+      'cisd 300: intro to ai & data science [folsom lake college]',
+      'csci 26: discrete structures [sierra college]',
+      'csci 66: oop using c++ [sierra college]',
+      'csci 46: system programming with c [sierra college]',
+      'csci 39: computer architecture & assembly language [sierra college]',
+      'mech 25: computing for robotics & automation [sierra college]',
+      'mech 10: fundamentals of electronics [sierra college]',
+      'mech 1: the science of electronics [sierra college]',
     ],
   },
 ]
