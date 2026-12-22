@@ -5,10 +5,10 @@ export const courses: Semester[] = [
   {
     term: 'fall 2026',
     courses: [
+      'cs 61a: structure & interpretation of computer programs (via cs 47a)',
+      'cs 61b: data structures (via cs 47b)',
       'math 56: linear algebra (geometric)',
       'data 198: data science decal',
-      'cs 61b: data structures (via cs 47b)',
-      'cs 61a: structure & interpretation of computer programs (via cs 47a)',
       'demog 110: introduction to population analysis',
       'cdss 198: careers in computing & data science seminar',
       'data 197: internship-credit class',
