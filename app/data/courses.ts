@@ -8,8 +8,8 @@ export const courses: Semester[] = [
       '[data 100](https://ds100.org/): principles & techniques of data science',
       '[legalst 123](https://undergraduate.catalog.berkeley.edu/courses/1567121): data, prediction & law',
       '[isf 100j](https://graduate.catalog.berkeley.edu/courses/1479901/overview-aoYks): the social life of computing',
-      '[cdss 170](https://datadisco.cdss.berkeley.edu/schedule/): data discovery research practicum',
-      '[data scholars](https://cdss.berkeley.edu/dsus/student-opportunities/data-scholars): data 100 academic development',
+      '[cdss 170](https://datadisco.cdss.berkeley.edu/schedule/): data discovery research',
+      '[data 36](https://undergraduate.catalog.berkeley.edu/courses/1666381/overview-aoYks): data scholars seminar',
     ],
   },
   {
