@@ -17,7 +17,7 @@ function CourseList() {
     <>
       {courses.map((semester) => (
         <React.Fragment key={semester.term}>
-          <h2>{semester.term}</h2>
+          <h2>{inline(semester.term)}</h2>
           <ul>
             {semester.courses.map((course, i) => <li key={i}>{inline(course)}</li>)}
           </ul>
