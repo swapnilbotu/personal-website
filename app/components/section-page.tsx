@@ -67,7 +67,7 @@ function GroupedEntries({ groups }: { groups: Group[] }) {
 function ProjectList() {
   return (
     <>
-      <h2>selected projects</h2>
+      <h2>highlighted projects</h2>
       <ul className="entries">
         {projects.map((project) => (
           <li key={project.title}>
@@ -76,7 +76,7 @@ function ProjectList() {
             ) : project.title}{' '}
             <span className="meta">({project.category})</span>
             <div className="entry-detail">
-              {project.description}
+              {inline(project.description)}
               {project.links?.length ? (
                 <span className="project-links">
                   {' '}·{' '}
