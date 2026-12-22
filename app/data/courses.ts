@@ -7,9 +7,9 @@ export const courses: Semester[] = [
     courses: [
       '[cs 61a](https://cs61a.org/fa26/): structure & interpretation of computer programs (via cs 47a)',
       '[cs 61b](https://fa26.datastructur.es/): data structures (via cs 47b)',
-      '[math 56](https://undergraduate.catalog.berkeley.edu/courses/1629881): linear algebra (geometric)',
+      '[math 56](https://math.berkeley.edu/~apaulin/56%20%28Fall%202025%29.html): linear algebra (geometric)',
       '[data 198](https://dssdecal.org/fa26/): data science decal',
-      '[demog 110](https://www.demog.berkeley.edu/courses/): introduction to population analysis',
+      '[demog 110](https://www.demog.berkeley.edu/courses/#110:~:text=Seminars%20%28Various%20Topics%29-,110,Introduction%20to%20Population%20Analysis,-C126): introduction to population analysis',
       '[cdss 198](https://classes.berkeley.edu/node/527584): careers in computing & data science seminar',
       '[data 197](https://undergraduate.catalog.berkeley.edu/courses/1586121/overview-aoYks): internship-credit class',
       '[dutch 171ac](https://undergraduate.catalog.berkeley.edu/courses/1050641): from new amsterdam to new york: race, culture, and identity in new netherland',
