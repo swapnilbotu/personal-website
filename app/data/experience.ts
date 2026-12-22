@@ -15,7 +15,7 @@ export const experience: Group[] = [
       {
         role: 'machine learning engineering intern',
         org: 'home details',
-        dates: 'august 2026 – present',
+        dates: 'august 2026 – december 2026',
         url: 'https://www.homedetailservices.com/',
         detail: 'deployed XGBoost lead-scoring for 1.1M+ homes; doubling booking rates and yielding $15K additional revenue.',
       },
