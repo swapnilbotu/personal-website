@@ -3,6 +3,16 @@ export type Semester = { term: string; courses: string[] }
 // Keep completed and current courses separate; do not present planned courses as completed.
 export const courses: Semester[] = [
   {
+    term: '*spring 2027 (tentative)*',
+    courses: [
+      'data 100',
+      'legalst 123',
+      'isf 100j',
+      'data discovery class',
+      'data scholars class',
+    ],
+  },
+  {
     term: 'fall 2026',
     courses: [
       '[cs 61a](https://cs61a.org/fa26/): structure & interpretation of computer programs (via cs 47a)',
