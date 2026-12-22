@@ -5,14 +5,14 @@ export const courses: Semester[] = [
   {
     term: 'fall 2026',
     courses: [
-      'cs 61a: structure & interpretation of computer programs (via cs 47a)',
-      'cs 61b: data structures (via cs 47b)',
-      'math 56: linear algebra (geometric)',
-      'data 198: data science decal',
-      'demog 110: introduction to population analysis',
-      'cdss 198: careers in computing & data science seminar',
-      'data 197: internship-credit class',
-      'dutch 171ac: from new amsterdam to new york: race, culture, and identity in new netherland',
+      '[cs 61a](https://cs61a.org/fa26/): structure & interpretation of computer programs (via cs 47a)',
+      '[cs 61b](https://fa26.datastructur.es/): data structures (via cs 47b)',
+      '[math 56](https://undergraduate.catalog.berkeley.edu/courses/1629881): linear algebra (geometric)',
+      '[data 198](https://dssdecal.org/fa26/): data science decal',
+      '[demog 110](https://www.demog.berkeley.edu/courses/): introduction to population analysis',
+      '[cdss 198](https://classes.berkeley.edu/node/527584): careers in computing & data science seminar',
+      '[data 197](https://undergraduate.catalog.berkeley.edu/courses/1586121/overview-aoYks): internship-credit class',
+      '[dutch 171ac](https://undergraduate.catalog.berkeley.edu/courses/1050641): from new amsterdam to new york: race, culture, and identity in new netherland',
     ],
   },
   {
