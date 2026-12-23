@@ -562,3 +562,39 @@ pre {
 @media (max-width: 500px) {
   .prose .music-album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
 }
+
+/* long walks: clickable activity covers, with a caption for the original Zion photo */
+.prose .walk-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 632px;
+}
+.prose .walk-card {
+  display: block;
+  min-width: 0;
+  aspect-ratio: 9 / 16;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.prose .walk-card img { display: block; width: 100%; height: auto; }
+.prose .walk-card-zion {
+  display: flex;
+  flex-direction: column;
+  background: #242322;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+}
+.prose .walk-card-zion img { flex: 1; min-height: 0; height: 0; object-fit: cover; object-position: center; }
+.prose .walk-card-info { padding: 12px 10px 14px; }
+.prose .walk-card-title { display: block; font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+.prose .walk-card-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; font-size: 11px; line-height: 1.45; }
+.prose .walk-card-stats strong { display: block; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.prose .walk-card:hover { opacity: .92; }
+.prose .walk-card:focus-visible { outline: 2px solid var(--rule); outline-offset: 3px; }
+@media (max-width: 500px) {
+  .prose .walk-gallery { grid-template-columns: minmax(0, 1fr); max-width: 340px; }
+}
