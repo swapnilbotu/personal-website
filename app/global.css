@@ -544,8 +544,11 @@ pre {
 /* pc build gallery: maintain photo proportions and keep video user-initiated */
 .prose .pc-build-gallery { display: grid; grid-template-columns: minmax(0, 1.163636fr) minmax(0, 1.333333fr); gap: 12px; align-items: start; }
 .prose .pc-build-gallery img { display: block; width: 100%; height: auto; min-width: 0; border-radius: 6px; }
-.prose .pc-build-video { display: block; width: min(100%, 340px); height: auto; margin: 16px auto 0; border-radius: 6px; }
+.prose .pc-build-videos { display: grid; grid-template-columns: minmax(0, .562637fr) minmax(0, 1.779167fr); gap: 12px; align-items: start; margin-top: 12px; }
+.prose .pc-build-video { display: block; width: 100%; height: auto; min-width: 0; margin: 0; border-radius: 6px; }
 @media (max-width: 500px) {
-  .prose .pc-build-gallery { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .prose .pc-build-gallery,
+  .prose .pc-build-videos { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .prose .pc-build-video { width: min(100%, 340px); margin: 0 auto; }
+  .prose .pc-build-video-wide { width: 100%; }
 }
-.prose .pc-build-video-wide { width: min(100%, 600px); }
