@@ -530,3 +530,13 @@ pre {
 .entries li { margin-bottom: 0.72em; }
 .entry-detail { margin-top: 0.2em; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .project-links { white-space: normal; }
+
+/* soccer hobby gallery: preserve original photo proportions */
+.prose .soccer-gallery { display: grid; gap: 12px; align-items: start; }
+.prose .soccer-gallery.berkeley { grid-template-columns: 1.333333fr .787760fr; }
+.prose .soccer-gallery.high-school { grid-template-columns: 1.333333fr 1.5fr; }
+.prose .soccer-gallery img { display: block; width: 100%; height: auto; min-width: 0; border-radius: 6px; }
+@media (max-width: 500px) {
+  .prose .soccer-gallery.berkeley,
+  .prose .soccer-gallery.high-school { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
