@@ -34,6 +34,11 @@ function CustomLink(props) {
     return <a {...props} target="_blank" rel="noopener noreferrer" />
   }
 
+  // Text fragments need native document navigation for browser highlighting.
+  if (href.startsWith('/') && href.includes(':~:text=')) {
+    return <a {...props} />
+  }
+
   if (href.startsWith('/')) {
     return (
       <Link href={href} {...props}>
