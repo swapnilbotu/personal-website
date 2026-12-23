@@ -139,12 +139,34 @@ function tabRowKit() {
     right.style.left = `${last.right - start}px`
   }
 
+  /** Make a keyboard-focused tab visible, even if it starts outside the clip. */
+  function showTab(box: HTMLElement, index: number) {
+    const layout = measure(box)
+    if (index < 0 || shownAt(layout, layout.nav.scrollLeft).includes(index)) return
+    let page: number | null = 0
+    while (page !== null && !shownAt(layout, page).includes(index)) {
+      page = nextPage(layout, page)
+    }
+    if (page !== null) {
+      goTo(box, page, false)
+      render(box)
+    }
+  }
+
   /** Moves one page; what an arrow does. */
-  function turnPage(box: HTMLElement, direction: number) {
+  function turnPage(box: HTMLElement, direction: number, keyboard = false) {
     const layout = measure(box)
     const start = layout.nav.scrollLeft
     const page = direction > 0 ? nextPage(layout, start) : prevPage(layout, start)
-    if (page !== null) goTo(box, page, true)
+    if (page !== null) {
+      goTo(box, page, !keyboard)
+      if (keyboard) {
+        render(box)
+        const next = shownAt(measure(box), layout.nav.scrollLeft)
+        const target = direction > 0 ? next[0] : next[next.length - 1]
+        layout.nav.querySelectorAll('a')[target]?.focus({ preventScroll: true })
+      }
+    }
   }
 
   /** Opens on the first page that shows the current tab. */
@@ -169,7 +191,7 @@ function tabRowKit() {
     render(box)
   }
 
-  return { render, turnPage, showCurrentTab, restore }
+  return { render, turnPage, showCurrentTab, showTab, restore }
 }
 
 const kit = tabRowKit()
@@ -195,17 +217,31 @@ export function TabRow({ children }: { children: React.ReactNode }) {
     const nav = box?.querySelector('nav')
     if (!box || !nav) return
     const update = () => kit.render(box)
+    let width = nav.clientWidth
+    const resize = () => {
+      if (width === nav.clientWidth) return
+      width = nav.clientWidth
+      box.style.removeProperty('--room')
+      kit.showCurrentTab(box)
+    }
+    const focusTab = (event: FocusEvent) => {
+      const links = Array.from(nav.querySelectorAll('a'))
+      const index = links.indexOf(event.target as HTMLAnchorElement)
+      if (index >= 0) kit.showTab(box, index)
+    }
     update()
     nav.addEventListener('scroll', update, { passive: true })
-    window.addEventListener('resize', update)
+    nav.addEventListener('focusin', focusTab)
+    window.addEventListener('resize', resize)
     return () => {
       nav.removeEventListener('scroll', update)
-      window.removeEventListener('resize', update)
+      nav.removeEventListener('focusin', focusTab)
+      window.removeEventListener('resize', resize)
     }
   }, [])
 
-  function turn(direction: number) {
-    if (wrapper.current) kit.turnPage(wrapper.current, direction)
+  function turn(direction: number, keyboard: boolean) {
+    if (wrapper.current) kit.turnPage(wrapper.current, direction, keyboard)
   }
 
   // suppressHydrationWarning: the inline script may have set these elements'
@@ -219,7 +255,7 @@ export function TabRow({ children }: { children: React.ReactNode }) {
         aria-label="scroll tabs left"
         hidden
         suppressHydrationWarning
-        onClick={() => turn(-1)}
+        onClick={(event) => turn(-1, event.detail === 0)}
       >
         «
       </button>
@@ -229,7 +265,7 @@ export function TabRow({ children }: { children: React.ReactNode }) {
         aria-label="scroll tabs right"
         hidden
         suppressHydrationWarning
-        onClick={() => turn(1)}
+        onClick={(event) => turn(1, event.detail === 0)}
       >
         »
       </button>

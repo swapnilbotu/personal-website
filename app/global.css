@@ -19,7 +19,7 @@
 html {
   background: var(--bg);
   color-scheme: light only;
-  min-width: 360px;
+  min-width: 0;
 }
 
 body {
@@ -36,6 +36,7 @@ main {
   max-width: 820px;
   margin: 0 auto;
   padding: 9vh 34px 8vh;
+  overflow-wrap: break-word;
 }
 
 h1 {
@@ -140,6 +141,11 @@ nav[aria-label="sections"] a[aria-current="page"]:hover,
 nav[aria-label="sections"] a[aria-current="page"]:active {
   background: var(--wash-3);
 }
+nav[aria-label="sections"] a:focus-visible {
+  outline: 2px solid var(--rule);
+  outline-offset: -2px;
+  box-shadow: none;
+}
 nav[aria-label="sections"] .sep { color: var(--muted); user-select: none; }
 
 /* The rule under the tabs sits on the wrapper, not the nav, so clipping the
@@ -195,6 +201,8 @@ section h2 {
   margin: 1.5em 0 0.4em;
 }
 section h2:first-child { margin-top: 0; }
+/* Maintain the original about section heading style with the correct heading level. */
+#about h2 { color: var(--ink); margin: 1.2em 0 0.35em; }
 
 /* sub-headings inside a section's prose (hobbies: races, routes) */
 section h3 {
@@ -317,7 +325,7 @@ footer .links {
 }
 footer .links a {
   display: inline-flex;
-  padding: 4px;
+  padding: 6px;
   margin: 0;
   border-radius: 4px;
   text-decoration: none;
@@ -522,9 +530,6 @@ pre {
   --sh-property: #e25a1c;
   --sh-entity: #e25a1c;
 }
-
-/* inline KaTeX: match surrounding text size (display math stays default) */
-:not(.katex-display) > .katex { font-size: 1em; }
 
 /* Swapnil-specific additions */
 .entries li { margin-bottom: 0.72em; }

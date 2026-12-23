@@ -1,4 +1,4 @@
 import type { NextConfig } from 'next'
 
-const nextConfig: NextConfig = { serverExternalPackages: ['katex'] }
+const nextConfig: NextConfig = {}
 export default nextConfig

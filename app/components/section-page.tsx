@@ -83,7 +83,7 @@ function ProjectList() {
                   {project.links.map((link, i) => (
                     <React.Fragment key={link.label}>
                       {i > 0 && ' / '}
-                      <a href={link.href} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
+                      <a href={link.href} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} ${link.label} (opens in new tab)`}>{link.label} ↗</a>
                     </React.Fragment>
                   ))}
                 </span>
@@ -137,7 +137,7 @@ export function SectionPage({ current }: { current: SectionId }) {
       <div className="intro">
         <div className="text"><CustomMDX source={intro.content} /></div>
         <div className="profile-photo">
-          <Image src={intro.image} alt={intro.imageAlt} width={220} height={220} priority unoptimized />
+          <Image src={intro.image} alt={intro.imageAlt} width={220} height={220} sizes="(max-width: 640px) 190px, 220px" priority />
         </div>
       </div>
 

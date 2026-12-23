@@ -3,8 +3,6 @@ import Image from 'next/image'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import { highlight } from 'sugar-high'
 import React from 'react'
-import remarkMath from 'remark-math'
-import rehypeKatex from 'rehype-katex'
 import { inline } from 'app/lib/inline'
 
 function Table({ data }) {
@@ -213,10 +211,6 @@ export function CustomMDX(props) {
         parseFrontmatter: true,
         blockJS: false,
         blockDangerousJS: false,
-        mdxOptions: {
-          remarkPlugins: [remarkMath],
-          rehypePlugins: [rehypeKatex],
-        },
       }}
       components={{ ...components, ...(props.components || {}) }}
     />

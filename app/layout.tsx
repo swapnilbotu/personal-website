@@ -1,23 +1,15 @@
 import './global.css'
-import 'katex/dist/katex.min.css'
 import type { Metadata } from 'next'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
-import { baseUrl } from 'app/lib/site'
+import { baseUrl, siteDescription } from 'app/lib/site'
 import { getLatestCommitDate } from './lib/git-date'
 import { REVEAL_SECTION } from './lib/reveal'
-
-const description =
-  'swapnil botu is a uc berkeley data science student building useful products with applied machine learning, engineering, and data.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: { default: 'swapnil botu', template: '%s | swapnil botu' },
-  description,
-  openGraph: {
-    title: 'swapnil botu', description, url: baseUrl,
-    siteName: 'swapnil botu', locale: 'en_US', type: 'website',
-  },
+  description: siteDescription,
   robots: { index: true, follow: true },
 }
 
