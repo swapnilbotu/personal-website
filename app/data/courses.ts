@@ -39,6 +39,7 @@ export const courses: Semester[] = [
       '[mech 25](https://catalog.sierracollege.edu/course-outlines/mech-0025/): computing for robotics & automation [sierra college]',
       '[mech 10](https://catalog.sierracollege.edu/course-outlines/mech-0010/): fundamentals of electronics [sierra college]',
       '[mech 1](https://catalog.sierracollege.edu/course-outlines/mech-0001/): the science of electronics [sierra college]',
+      '[math 004c](https://www.westvalley.edu/catalog/courses/mathematics/math004c.html): linear algebra [west valley college]',
     ],
   },
 ]
