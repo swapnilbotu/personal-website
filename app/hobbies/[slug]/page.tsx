@@ -26,7 +26,7 @@ export default async function Hobby({ params }: { params: Promise<{ slug: string
       <BackLink href="/hobbies">← back</BackLink>
       <h1 className="post-title">{hobby.title}</h1>
       <article className="prose">
-        <CustomMDX source={hobby.content} />
+        {hobby.content && <CustomMDX source={hobby.content} />}
       </article>
     </section>
   )
