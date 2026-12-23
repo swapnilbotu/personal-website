@@ -12,7 +12,7 @@ export const projects: Project[] = [
     title: 'CADSwarm',
     href: 'https://cadswarm.design',
     category: 'ai / engineering',
-    description: 'CAD platform enabling humans & ai agents to collaboratively design, simulate, and optimize 3D models.',
+    description: 'CAD platform for humans & ai agents to collaboratively design, simulate and optimize 3D models.',
     links: [{ label: 'code', href: 'https://github.com/swapnilbotu/cadswarm' }, { label: 'site', href: 'https://cadswarm.design' }],
   },
   {

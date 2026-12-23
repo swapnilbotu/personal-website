@@ -79,7 +79,7 @@ function ProjectList() {
               {inline(project.description)}
               {project.links?.length ? (
                 <span className="project-links">
-                  {' '}·{' '}
+                  {' '}
                   {project.links.map((link, i) => (
                     <React.Fragment key={link.label}>
                       {i > 0 && ' / '}
