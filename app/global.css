@@ -548,3 +548,4 @@ pre {
 @media (max-width: 500px) {
   .prose .pc-build-gallery { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 }
+.prose .pc-build-video-wide { width: min(100%, 600px); }
