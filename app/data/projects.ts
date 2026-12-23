@@ -39,6 +39,7 @@ export const projects: Project[] = [
   },
   {
     title: 'Self-Driving RC Car',
+    id: 'self-driving-rc-car',
     category: 'robotics / computer vision',
     description: 'built autonomous rc car using arduino, lidar, and opencv with canny edge detection and the hough transform: enabling lane keeping, obstacle avoidance, steering, and speed control.',
   },
