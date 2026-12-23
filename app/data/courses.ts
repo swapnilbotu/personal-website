@@ -32,6 +32,7 @@ export const courses: Semester[] = [
       '[cisd 412](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20314%20Computer%20Vision%20I): computer vision [folsom lake college]',
       '[ai 312](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20312%20Natural%20Language%20Processing%20I): natural language processing i [folsom lake college]',
       '[cisd 300](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20300%20Introduction%20to%20Artificial%20Intelligence%20and%20Machine%20Learning): intro to ai & data science [folsom lake college]',
+      '[math 004c](https://www.westvalley.edu/catalog/courses/mathematics/math004c.html): linear algebra [west valley college]',
       '[csci 26](https://catalog.sierracollege.edu/course-outlines/csci-0026/): discrete structures [sierra college]',
       '[csci 66](https://catalog.sierracollege.edu/course-outlines/csci-0066/): object-oriented programming using c++ [sierra college]',
       '[csci 46](https://catalog.sierracollege.edu/course-outlines/csci-0046/): system programming with c [sierra college]',
@@ -39,7 +40,6 @@ export const courses: Semester[] = [
       '[mech 25](https://catalog.sierracollege.edu/course-outlines/mech-0025/): computing for robotics & automation [sierra college]',
       '[mech 10](https://catalog.sierracollege.edu/course-outlines/mech-0010/): fundamentals of electronics [sierra college]',
       '[mech 1](https://catalog.sierracollege.edu/course-outlines/mech-0001/): the science of electronics [sierra college]',
-      '[math 004c](https://www.westvalley.edu/catalog/courses/mathematics/math004c.html): linear algebra [west valley college]',
     ],
   },
 ]
