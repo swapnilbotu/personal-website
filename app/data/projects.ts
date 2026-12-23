@@ -1,5 +1,6 @@
 export type Project = {
   title: string
+  id?: string
   href?: string
   category: string
   description: string
@@ -30,6 +31,7 @@ export const projects: Project[] = [
   },
   {
     title: 'UC Berkeley Meal Planner',
+    id: 'berkeley-meal-planner',
     href: 'https://github.com/swapnilbotu/berkeley-meal-planner',
     category: 'automation / product',
     description: 'automated meal planner analyzing ~300 daily berkeley meal-swipe options against macros and dietary preferences; syncs recommendations to google tasks.',

@@ -70,7 +70,7 @@ function ProjectList() {
       <h2>highlighted projects</h2>
       <ul className="entries">
         {projects.map((project) => (
-          <li key={project.title}>
+          <li key={project.title} id={project.id}>
             {project.href ? (
               <a href={project.href} target="_blank" rel="noopener noreferrer">{project.title}</a>
             ) : project.title}{' '}
