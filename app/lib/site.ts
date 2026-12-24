@@ -1,11 +1,7 @@
 import type { Metadata } from 'next'
 
-// Change NEXT_PUBLIC_SITE_URL when the custom domain is ready.
-const rawUrl = process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : 'https://swapnilbotu.vercel.app')
-export const baseUrl = rawUrl.replace(/\/$/, '')
+// Use the public custom domain for canonical URLs, including preview deployments.
+export const baseUrl = 'https://swapnilbotu.com'
 
 export const siteDescription =
   'swapnil botu is a uc berkeley data science student building useful products with applied machine learning, engineering, and data.'
