@@ -1,7 +1,7 @@
 import { SectionPage } from 'app/components/section-page'
 import { baseUrl, pageMetadata, siteDescription } from 'app/lib/site'
 
-export const metadata = pageMetadata('swapnil botu | uc berkeley data science', '/', siteDescription)
+export const metadata = pageMetadata('swapnil botu', '/', siteDescription)
 
 // Recruiters land on experience rather than a blog or an empty splash page.
 export default function Page() {
