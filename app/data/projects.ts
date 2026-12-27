@@ -24,10 +24,10 @@ export const projects: Project[] = [
   },
   {
     title: 'WorldKnower',
-    href: 'https://github.com/TechBroMoho/WorldKnower',
+    href: 'https://worldknower.swapnilbotu.com',
     category: 'machine learning / computer vision',
     description: '([geoguessr](https://www.geoguessr.com) bot) cnn-based image geolocation system trained on 40k images across 40 top countries.',
-    links: [{ label: 'code', href: 'https://github.com/TechBroMoho/WorldKnower' }],
+    links: [{ label: 'code', href: 'https://github.com/TechBroMoho/WorldKnower' }, { label: 'site', href: 'https://worldknower.swapnilbotu.com' }],
   },
   {
     title: 'UC Berkeley Meal Planner',
