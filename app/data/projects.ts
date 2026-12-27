@@ -17,10 +17,10 @@ export const projects: Project[] = [
   },
   {
     title: 'CareerMatch',
-    href: 'https://careermatch.vercel.app',
+    href: 'https://careermatch.swapnilbotu.com',
     category: 'ai / product',
     description: 'career exploration platform used by 1500+ high school students in sacramento. built a career recommendation system, AI chatbot, and real-world opportunity matching with tailored guidance.',
-    links: [{ label: 'code', href: 'https://github.com/swapnilbotu/CareerMatch' }, { label: 'site', href: 'https://careermatch.vercel.app' }],
+    links: [{ label: 'code', href: 'https://github.com/swapnilbotu/CareerMatch' }, { label: 'site', href: 'https://careermatch.swapnilbotu.com' }],
   },
   {
     title: 'WorldKnower',
