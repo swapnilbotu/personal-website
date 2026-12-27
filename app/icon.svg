@@ -1,9 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 150 950 950" width="64" height="64">
-  <title>Swapnil Botu SB cube</title>
-  <rect x="150" y="150" width="950" height="950" rx="100" fill="#fef7df"/>
-  <g fill="#a4c2dc">
-    <path d="M627 194 948 383 627 576 303 387Z"/>
-    <path d="M275 419 609 611 609 724 372 582 372 636 609 773 609 1068 275 859 275 726 514 875 514 820 275 669Z"/>
-    <path fill-rule="evenodd" d="M648 611 977 415 978 648 927 691 978 718 978 860 649 1068Z M743 654 886 564 886 645 743 732Z M744 821 885 742 885 811 744 901Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#dce9f5"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#111827">s</text>
 </svg>
