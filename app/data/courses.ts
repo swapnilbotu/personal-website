@@ -30,7 +30,7 @@ export const courses: Semester[] = [
     courses: [
       '[cisd 351](https://flc.losrios.edu/academics/programs-majors/computer-information-science?tab=3#:~:text=CISD%20351%20Data%20Science%20Foundations): data science foundations (uc berkeley data 8 equivalent) [folsom lake college]',
       '[cisd 412](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20314%20Computer%20Vision%20I): computer vision [folsom lake college]',
-      '[ai 312](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20312%20Natural%20Language%20Processing%20I): natural language processing i [folsom lake college]',
+      '[ai 312](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20312%20Natural%20Language%20Processing%20I): natural language processing I [folsom lake college]',
       '[cisd 300](https://flc.losrios.edu/academics/programs-majors/artificial-intelligence?tab=3#:~:text=AI%20300%20Introduction%20to%20Artificial%20Intelligence%20and%20Machine%20Learning): intro to ai & data science [folsom lake college]',
       '[math 004c](https://www.westvalley.edu/catalog/courses/mathematics/math004c.html): linear algebra [west valley college]',
       '[csci 26](https://catalog.sierracollege.edu/course-outlines/csci-0026/): discrete structures [sierra college]',
